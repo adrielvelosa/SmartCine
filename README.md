@@ -46,15 +46,17 @@
 
 ## 3. Funcionamento do Sistema
 
-O 'CinemaInteligente' é uma aplicação de linha de comando desenvolvida em PHP para gerenciar operações básicas de um cinema.
+O 'CinemaInteligente' é uma aplicação de linha de comando desenvolvida em PHP para gerenciar operações básicas de um cinema. Agora foram adicionadas funções como: polimorfismo e encapsulamento.
 
 ### Funcionalidades Disponíveis
 
-1. Cadastro de Cliente: Adiciona clientes com nome, sobrenome e idade.
+1. Cadastro de Cliente: Adiciona clientes com nome, sobrenome, idade e status de estudante.
 2. Listar Filmes
-3. Cadastrar Cliente em Sessão
+3. Comprar ingresso
 4. Listar Sessões
 5. Exibir Cardápio
+6. Editar Cliente 
+7. Excluir Cliente
 
 ### Fluxo de Uso
 

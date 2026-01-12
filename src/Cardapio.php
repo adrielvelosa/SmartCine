@@ -4,13 +4,13 @@ namespace Unimar\TrabalhoGustavo;
 
 class Cardapio {
 
-    protected string $combo;
+    private string $combo;
 
-    protected string $comida;
+    private string $comida;
 
-    protected string $bebida;
+    private string $bebida;
 
-    protected string $doce;
+    private string $doce;
 
 
     public function __construct(string $combo,string $comida, string $bebida, string $doce) {
@@ -21,19 +21,35 @@ class Cardapio {
 
     }
 
-    public function getCombo():string{
+    public function getCombo(): string{
         return $this->combo;
     }
    
-    public function getBebida():string{
+    public function getBebida(): string{
         return $this->bebida;
     }
    
-    public function getComida():string{
+    public function getComida(): string{
         return $this->comida;
     }
    
-    public function getDoce():string{
+    public function getDoce(): string{
         return $this->doce;
+    }
+
+    public function setCombo(string $combo): void {
+        $this->combo = $combo;
+    }
+
+    public function setComida(string $comida): void {
+        $this->comida = $comida;
+    }
+
+    public function setBebida(string $bebida): void {
+        $this->bebida = $bebida;
+    }
+
+    public function setDoce(string $doce): void {
+        $this->doce = $doce;
     }
 }
